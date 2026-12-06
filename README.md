@@ -252,7 +252,7 @@ The following table summarizes the primary responsibility for each repository co
 | `notebooks/Initial_data_inspection.ipynb` | Duckwoo Kwon | Initial data inspection using SQLite and Pandas |
 | `notebooks/Data_Cleaning.ipynb` | Duckwoo Kwon | Prediction data cleaning and validation |
 | `notebooks/Station_Data_Preparation.ipynb` | Duckwoo Kwon | Station metadata preparation and distance calculation |
-| `notebooks/Data_Merging.ipynb` | Junhyung Han | Integration of cleaned prediction and station data |
+| `notebooks/Data_Merging.ipynb` | Junhyung Han | Integration of cleaned prediction and station datasets using a left join, validation of record preservation and station matching, and export of the final merged dataset. |
 | `notebooks/WMATA_Data_Analysis.ipynb` | Duckwoo Kwon | Exploratory data analysis and visualization |
 | `output/figures/` | Duckwoo Kwon | Analysis figures |
 | `Data_Dictionary.md` | Duckwoo Kwon | Dataset schema and field descriptions |
